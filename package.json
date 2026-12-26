@@ -1,0 +1,18 @@
+{
+  "name": "movix-tizenbrew",
+  "version": "1.0.0",
+  "description": "Movix TV",
+  "packageType": "mods",
+  "appName": "Movix",
+  "websiteURL": "https://movix.fun/robots.txt",
+  "main": "main.js",
+  "serviceFile": "service.js",
+  "keys": [
+    "MediaPlayPause",
+    "MediaPlay",
+    "MediaPause",
+    "MediaStop",
+    "MediaRewind",
+    "MediaFastForward"
+  ]
+}
